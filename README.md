@@ -17,9 +17,14 @@ This repository contains the work related to the Master's project focused on the
 - Produce 3D models useful for clinical support and surgical planning
 
 ## Repository Structure
-├── data/               # (Place for datasets or sample data - not uploaded due to size)
+├── data/               # Datasets or sample data (not uploaded due to size)
+
 ├── notebooks/          # Jupyter notebooks for experiments
+
 ├── src/                # Source code
+
 ├── results/            # Output segmentations, 3D models, figures
+
 ├── docs/               # Documentation and reports
+
 └── README.md
